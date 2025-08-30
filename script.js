@@ -36,7 +36,6 @@ function addTransaction(e) {
 }
 
 function updateTransactionList() {
-
     transactionListEl.innerHTML = "";
 
     const sortedTransactions = [...transactions].reverse();
@@ -81,16 +80,16 @@ function formatCurrency(number) {
 }
 
 function removeTransaction(id) {
-  // filter out the one we wanted to delete
+  // Remove from in-memory array
   transactions = transactions.filter((transaction) => transaction.id !== id);
 
-  localStorage.setItem("transcations", JSON.stringify(transactions));
+  // Update localStorage
+  localStorage.setItem("transactions", JSON.stringify(transactions));
 
   updateTransactionList();
   updateSummary();
 }
 
 // initial render
-localStorage.clear();
 updateTransactionList();
 updateSummary();
