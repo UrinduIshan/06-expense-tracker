@@ -113,6 +113,12 @@ body {
    gap: 24px;
 }
 
+.main-container h2 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    color: #2d3748;
+}
 
 .transaction-container {
     height: 100%;
